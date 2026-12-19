@@ -28,9 +28,11 @@ Independent experiments exploring LLM security risks, model behaviour and evalua
 
 Prompt evaluation, model comparison, sanitized results and documented limitations.
 
+**QA automation:** 67-test pytest and Playwright framework with fail-first regression proofs. Evidence: [ai-security-lab](https://github.com/vinaykumarhm07-ux/ai-security-lab).
+
 ## Technical Toolkit
 
-Product validation · Manual testing · Regression testing · JIRA · Industrial IoT · Power Automate · Excel · Python (learning)
+Product validation · Manual testing · Regression testing · JIRA · Industrial IoT · Power Automate · Excel · Python test automation (pytest, Playwright, HTTPX, FastAPI)
 
 ## Education & Credentials
 
