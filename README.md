@@ -48,4 +48,4 @@ Product validation · Manual testing · Regression testing · JIRA · Industrial
 
 ---
 
-<sub>Independent learning and research · Evidence-led evaluation · Continuous technical development</sub>
+<sub>AI security research and QA automation · Evidence-led evaluation · Continuous technical development</sub>
